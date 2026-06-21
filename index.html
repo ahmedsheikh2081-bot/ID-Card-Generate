@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart ID Card Generator</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container-fluid py-4">
+    <h1 class="text-center main-title mb-4">Portal Student ID Generator</h1>
+
+    <div class="row justify-content-center align-items-center main-wrapper">
+      
+      <div class="col-md-6 px-4">
+        <div class="form-container p-4">
+          <h3 class="text-center mb-4">Registration Form</h3>
+          
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" id="studentName" class="form-control" placeholder="e.g. Ahmed Sheikh">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">CNIC Number</label>
+            <input type="text" id="studentCnic" class="form-control" placeholder="e.g. 42101-XXXXXXX-X">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Select Course</label>
+            <select id="studentCourse" class="form-select">
+              <option selected disabled>Choose your course</option>
+              <option>Web & Mobile App Development</option>
+              <option>Python & Machine Learning</option>
+              <option>UI/UX Design Masterclass</option>
+              <option>DevOps Engineering</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Select Campus</label>
+            <select id="studentCampus" class="form-select">
+              <option selected disabled>Choose your campus</option>
+              <option>Bahadurabad Campus</option>
+              <option>Gulshan Campus</option>
+              <option>Zaitoon Ashraf IT Park</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label">Upload Profile Picture</label>
+            <input type="file" id="studentImage" class="form-control" accept="image/*">
+          </div>
+
+          <button onclick="buildIdCard()" class="btn btn-generate w-100 py-2">Generate Smart ID Card</button>
+        </div>
+      </div>
+
+      <div class="col-md-5 d-flex justify-content-center mt-4 mt-md-0">
+        <div id="displayArea">
+          <div class="empty-state text-center p-5">
+            <p class="text-muted">Fill the form and click generate to preview ID card</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+</body>
+</html>
